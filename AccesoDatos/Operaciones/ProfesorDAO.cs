@@ -17,5 +17,49 @@ namespace AccesoDatos.Operaciones
             var profe = contexto.Profesors.Where(p=> p.Usuario == usuario && p.Pass == pass).FirstOrDefault();
             return profe;
         }
+
+
+        // Obtener todos los profesores
+        public List<Profesor> getProfesores()
+        {
+            return contexto.Profesors.ToList();
+        }
+
+        // Obtener un profesor por usuario
+        public Profesor getProfesorID(string usuario)
+        {
+            return contexto.Profesors.FirstOrDefault(p => p.Usuario == usuario);
+        }
+
+        // Insertar un nuevo profesor
+        public void insertarProfesor(Profesor profesor)
+        {
+            contexto.Profesors.Add(profesor);
+            contexto.SaveChanges();
+        }
+
+        // Actualizar un profesor existente
+        public void actualizarProfesor(Profesor profesor)
+        {
+            var profeExistente = contexto.Profesors.FirstOrDefault(p => p.Usuario == profesor.Usuario);
+            if (profeExistente != null)
+            {
+                profeExistente.Nombre = profesor.Nombre;
+                profeExistente.Pass = profesor.Pass;
+                profeExistente.Email = profesor.Email;
+                contexto.SaveChanges();
+            }
+        }
+
+        // Eliminar un profesor por usuario
+        public void eliminarProfesor(string usuario)
+        {
+            var profesor = contexto.Profesors.FirstOrDefault(p => p.Usuario == usuario);
+            if (profesor != null)
+            {
+                contexto.Profesors.Remove(profesor);
+                contexto.SaveChanges();
+            }
+        }
     }
 }

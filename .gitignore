@@ -1,0 +1,23 @@
+# Visual Studio cache
+.vs/
+*.user
+*.suo
+
+# Build folders
+bin/
+obj/
+Debug/
+Release/
+
+# Copilot / IntelliSense cache
+*.db
+*.vsidx
+*.cache
+*.pdb
+*.dll
+*.sourcelink.json
+*.lock.json
+*.tmp
+
+# Otros temporales
+[Tt]emp/
