@@ -3,56 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\webapi\\controllers\\graficascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\graficascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\operaciones\\distribucioncalificacionesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\operaciones\\distribucioncalificacionesdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\operaciones\\alumnosporasignaturadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\operaciones\\alumnosporasignaturadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\context\\proyectocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\context\\proyectocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\models\\distribucioncalificaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\models\\distribucioncalificaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\models\\alumnosporasignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\models\\alumnosporasignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\models\\alumnoprofesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\models\\alumnoprofesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\webapi\\controllers\\profesorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\profesorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\operaciones\\profesordao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\operaciones\\profesordao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\models\\profesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\models\\profesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\webapi\\controllers\\asignaturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\asignaturacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\webapi\\controllers\\calificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\calificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\operaciones\\asignaturadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\operaciones\\asignaturadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\operaciones\\alumnodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\operaciones\\alumnodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\accesodatos\\models\\asignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AED7FDD-0094-4A26-AF56-E8C14E01C626}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\models\\asignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|c:\\users\\fzepe\\source\\repos\\schoolumg\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C1315D6-4988-4C50-A008-B319E6DB7810}|WebApi\\WebApi.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,164 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ProyectoContext.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Context\\ProyectoContext.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Context\\ProyectoContext.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Context\\ProyectoContext.cs",
-              "RelativeToolTip": "AccesoDatos\\Context\\ProyectoContext.cs",
-              "ViewState": "AgIAAIsAAAAAAAAAAAAcwLEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T22:53:08.198Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ProfesorController.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\ProfesorController.cs",
-              "RelativeDocumentMoniker": "WebApi\\Controllers\\ProfesorController.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\ProfesorController.cs",
-              "RelativeToolTip": "WebApi\\Controllers\\ProfesorController.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAQwCMAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T21:40:36.572Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AlumnosPorAsignaturaDAO.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\AlumnosPorAsignaturaDAO.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Operaciones\\AlumnosPorAsignaturaDAO.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\AlumnosPorAsignaturaDAO.cs",
-              "RelativeToolTip": "AccesoDatos\\Operaciones\\AlumnosPorAsignaturaDAO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T22:58:19.56Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "GraficasController.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\GraficasController.cs",
-              "RelativeDocumentMoniker": "WebApi\\Controllers\\GraficasController.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\GraficasController.cs",
-              "RelativeToolTip": "WebApi\\Controllers\\GraficasController.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBEAAAAsAAAAAAAAAA==",
+              "Title": "AsignaturaController.cs",
+              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\AsignaturaController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\AsignaturaController.cs",
+              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\AsignaturaController.cs*",
+              "RelativeToolTip": "WebApi\\Controllers\\AsignaturaController.cs*",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowGMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T23:09:17.075Z",
+              "WhenOpened": "2025-09-11T23:05:28.143Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Profesor.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\Profesor.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Models\\Profesor.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\Profesor.cs",
-              "RelativeToolTip": "AccesoDatos\\Models\\Profesor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Asignatura.cs",
+              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\Asignatura.cs",
+              "RelativeDocumentMoniker": "AccesoDatos\\Models\\Asignatura.cs",
+              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\Asignatura.cs",
+              "RelativeToolTip": "AccesoDatos\\Models\\Asignatura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T21:48:42.403Z"
+              "WhenOpened": "2025-10-10T15:26:55.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Program.cs",
+              "RelativeToolTip": "WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T15:35:31.98Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "DistribucionCalificacionesDAO.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\DistribucionCalificacionesDAO.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Operaciones\\DistribucionCalificacionesDAO.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\DistribucionCalificacionesDAO.cs",
-              "RelativeToolTip": "AccesoDatos\\Operaciones\\DistribucionCalificacionesDAO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Title": "AsignaturaDAO.cs",
+              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\AsignaturaDAO.cs",
+              "RelativeDocumentMoniker": "AccesoDatos\\Operaciones\\AsignaturaDAO.cs",
+              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\AsignaturaDAO.cs",
+              "RelativeToolTip": "AccesoDatos\\Operaciones\\AsignaturaDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T14:32:41.391Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "DistribucionCalificaciones.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\DistribucionCalificaciones.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Models\\DistribucionCalificaciones.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\DistribucionCalificaciones.cs",
-              "RelativeToolTip": "AccesoDatos\\Models\\DistribucionCalificaciones.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T14:40:49.06Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ProfesorDAO.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\ProfesorDAO.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Operaciones\\ProfesorDAO.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\ProfesorDAO.cs",
-              "RelativeToolTip": "AccesoDatos\\Operaciones\\ProfesorDAO.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T21:40:23.436Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AlumnosPorAsignatura.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\AlumnosPorAsignatura.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Models\\AlumnosPorAsignatura.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\AlumnosPorAsignatura.cs",
-              "RelativeToolTip": "AccesoDatos\\Models\\AlumnosPorAsignatura.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T22:56:53.3Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AlumnoProfesor.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\AlumnoProfesor.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Models\\AlumnoProfesor.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Models\\AlumnoProfesor.cs",
-              "RelativeToolTip": "AccesoDatos\\Models\\AlumnoProfesor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T16:46:56.671Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AlumnoDAO.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\AlumnoDAO.cs",
-              "RelativeDocumentMoniker": "AccesoDatos\\Operaciones\\AlumnoDAO.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\AccesoDatos\\Operaciones\\AlumnoDAO.cs",
-              "RelativeToolTip": "AccesoDatos\\Operaciones\\AlumnoDAO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T22:58:53.195Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CalificacionController.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\CalificacionController.cs",
-              "RelativeDocumentMoniker": "WebApi\\Controllers\\CalificacionController.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\CalificacionController.cs",
-              "RelativeToolTip": "WebApi\\Controllers\\CalificacionController.cs",
-              "ViewState": "AgIAAF0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T23:05:24.449Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AsignaturaController.cs",
-              "DocumentMoniker": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\AsignaturaController.cs",
-              "RelativeDocumentMoniker": "WebApi\\Controllers\\AsignaturaController.cs",
-              "ToolTip": "C:\\Users\\fzepe\\source\\repos\\SchoolUmg\\WebApi\\Controllers\\AsignaturaController.cs",
-              "RelativeToolTip": "WebApi\\Controllers\\AsignaturaController.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAswBoAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T23:05:28.143Z"
+              "WhenOpened": "2025-10-10T15:15:12.306Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -16,6 +16,27 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "WebApi.Controllers.AsignaturaController",
+    "Method": "ActualizarAsignatura",
+    "RelativePath": "api/actualizarAsignatura",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "asignatura",
+        "Type": "AccesoDatos.Models.Asignatura",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "WebApi.Controllers.CalificacionController",
     "Method": "actualizarCalificacion",
     "RelativePath": "api/actualizarCalificacion/{id}",
@@ -115,6 +136,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "WebApi.Controllers.AsignaturaController",
+    "Method": "EliminarAsignatura",
+    "RelativePath": "api/eliminarAsignatura",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "WebApi.Controllers.CalificacionController",
     "Method": "eliminarCalificacion",
     "RelativePath": "api/eliminarCalificacion/{id}",
@@ -128,6 +165,16 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi.Controllers.AsignaturaController",
+    "Method": "GetAllAsignaturas",
+    "RelativePath": "api/getAllAsignaturas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {
@@ -168,6 +215,22 @@
         "Name": "usuario",
         "Type": "System.String",
         "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi.Controllers.AsignaturaController",
+    "Method": "GetAsignaturaById",
+    "RelativePath": "api/getAsignaturaId/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
       }
     ],
     "ReturnTypes": []
@@ -216,6 +279,22 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApi.Controllers.AsignaturaController",
+    "Method": "InsertarAsignatura",
+    "RelativePath": "api/insertarAsignatura",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "asignatura",
+        "Type": "AccesoDatos.Models.Asignatura",
+        "IsRequired": true
+      }
+    ],
     "ReturnTypes": []
   },
   {
